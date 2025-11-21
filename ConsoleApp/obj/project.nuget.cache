@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "6+Z56PzI7pY=",
+  "success": true,
+  "projectFilePath": "E:\\ProjectCuttingEdge\\HospitalityIntelligencePlatform\\Agantra.ConsoleApp\\Agantra.ConsoleApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Nicko\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.23.0\\microsoft.visualstudio.azure.containers.tools.targets.1.23.0.nupkg.sha512"
+  ],
+  "logs": []
+}

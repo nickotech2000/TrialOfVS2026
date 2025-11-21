@@ -1,0 +1,14 @@
+E:\ProjectCuttingEdge\HospitalityIntelligencePlatform\Agantra.ConsoleApp\bin\Debug\net10.0\Agantra.ConsoleApp.exe
+E:\ProjectCuttingEdge\HospitalityIntelligencePlatform\Agantra.ConsoleApp\bin\Debug\net10.0\Agantra.ConsoleApp.deps.json
+E:\ProjectCuttingEdge\HospitalityIntelligencePlatform\Agantra.ConsoleApp\bin\Debug\net10.0\Agantra.ConsoleApp.runtimeconfig.json
+E:\ProjectCuttingEdge\HospitalityIntelligencePlatform\Agantra.ConsoleApp\bin\Debug\net10.0\Agantra.ConsoleApp.dll
+E:\ProjectCuttingEdge\HospitalityIntelligencePlatform\Agantra.ConsoleApp\bin\Debug\net10.0\Agantra.ConsoleApp.pdb
+E:\ProjectCuttingEdge\HospitalityIntelligencePlatform\Agantra.ConsoleApp\obj\Debug\net10.0\Agantra.ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\ProjectCuttingEdge\HospitalityIntelligencePlatform\Agantra.ConsoleApp\obj\Debug\net10.0\Agantra.ConsoleApp.AssemblyInfoInputs.cache
+E:\ProjectCuttingEdge\HospitalityIntelligencePlatform\Agantra.ConsoleApp\obj\Debug\net10.0\Agantra.ConsoleApp.AssemblyInfo.cs
+E:\ProjectCuttingEdge\HospitalityIntelligencePlatform\Agantra.ConsoleApp\obj\Debug\net10.0\Agantra.ConsoleApp.csproj.CoreCompileInputs.cache
+E:\ProjectCuttingEdge\HospitalityIntelligencePlatform\Agantra.ConsoleApp\obj\Debug\net10.0\Agantra.ConsoleApp.dll
+E:\ProjectCuttingEdge\HospitalityIntelligencePlatform\Agantra.ConsoleApp\obj\Debug\net10.0\refint\Agantra.ConsoleApp.dll
+E:\ProjectCuttingEdge\HospitalityIntelligencePlatform\Agantra.ConsoleApp\obj\Debug\net10.0\Agantra.ConsoleApp.pdb
+E:\ProjectCuttingEdge\HospitalityIntelligencePlatform\Agantra.ConsoleApp\obj\Debug\net10.0\Agantra.ConsoleApp.genruntimeconfig.cache
+E:\ProjectCuttingEdge\HospitalityIntelligencePlatform\Agantra.ConsoleApp\obj\Debug\net10.0\ref\Agantra.ConsoleApp.dll

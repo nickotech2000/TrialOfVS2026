@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Agantra.ConsoleApp": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
